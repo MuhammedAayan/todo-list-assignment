@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #eeeaf8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+#main {
+    width: 100%;
+    max-width: 550px;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px #ccc;
+}
+
+h2 {
+    text-align: center;
+    color: #5936a5;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: gray;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+#input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#todo-inp {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    outline: none;
+}
+
+button {
+    padding: 10px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#addBtn {
+    background: #7045c5;
+    color: white;
+}
+
+#delAllBtn {
+    background: #ffe0e0;
+    color: #d33;
+}
+
+.todo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    margin-bottom: 10px;
+    background: #f5f2fc;
+    border-radius: 7px;
+}
+
+.todo span {
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.todo button {
+    margin: 3px;
+}
+
+.del-btn {
+    background: #ffdddd;
+    color: red;
+}
+
+.edit-btn {
+    background: #e3dafa;
+    color: #5936a5;
+}
+
+.done-btn {
+    background: #d9f5e2;
+    color: green;
+}
+
+.todo.done span {
+    text-decoration: line-through;
+    color: gray;
+}
+
+button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+@media (max-width: 500px) {
+    #main {
+        padding: 20px;
+    }
+
+    .todo {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+}
